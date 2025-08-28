@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: motor-projects
+  labels:
+    name: motor-projects
+    project: motor-projects
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: motor-projects
+data:
+  environment: "production"
+  log_level: "info"
